@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marlowe Hair Studio — Cuts, Lived-In Color &amp; Styling</title>
+    <meta
+      name="description"
+      content="Boutique hair salon specializing in precision cuts, dimensional balayage, and restorative scalp rituals. Request an appointment online or call the studio."
+    />
+    <meta property="og:title" content="Marlowe Hair Studio — Cuts &amp; Lived-In Color" />
+    <meta
+      property="og:description"
+      content="Unhurried appointments, tailored cuts, and sunlit dimensional color in a calm studio setting."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238A563C'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='700' fill='%23FAF7F2'%3EM%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HairSalon",
+        "name": "Marlowe Hair Studio (Sample Demo)",
+        "description": "Boutique hair salon specializing in tailored cuts, lived-in balayage, and botanical treatments.",
+        "telephone": "+1-512-555-0194",
+        "email": "hello@marlowehair.example",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1408 South Congress Ave, Suite B",
+          "addressLocality": "Austin",
+          "addressRegion": "TX",
+          "postalCode": "78704",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:30",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday"],
+            "opens": "09:00",
+            "closes": "17:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="wordmark" href="#top" aria-label="Marlowe Hair Studio home">
+          <span class="wordmark-main">Marlowe</span>
+          <span class="wordmark-sub">Hair Studio</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#services">Services</a>
+          <a href="#lookbook">Lookbook</a>
+          <a href="#philosophy">Philosophy</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="phone-link" href="tel:+15125550194">(512) 555-0194</a>
+          <button type="button" class="btn btn-primary btn-sm" data-open-booking="">
+            Book Request
+          </button>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true" hidden>
+      <div class="drawer-head">
+        <span class="wordmark-main">Marlowe</span>
+        <button type="button" class="icon-close" id="drawer-close" aria-label="Close navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile links">
+        <a href="#services" class="drawer-link">Services &amp; Pricing</a>
+        <a href="#lookbook" class="drawer-link">Lookbook</a>
+        <a href="#philosophy" class="drawer-link">Studio Philosophy</a>
+        <a href="#reviews" class="drawer-link">Client Notes</a>
+        <a href="#visit" class="drawer-link">Hours &amp; Visit</a>
+      </nav>
+      <div class="drawer-footer">
+        <a class="btn btn-outline btn-block" href="tel:+15125550194">Call (512) 555-0194</a>
+        <button type="button" class="btn btn-primary btn-block" data-open-booking="">
+          Request Appointment
+        </button>
+      </div>
+    </aside>
+
+    <main id="main">
+      <!-- Asymmetric Editorial Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">South Congress &middot; Austin, TX</p>
+            <h1>Thoughtful cuts &amp; lived-in color, unhurried.</h1>
+            <p class="hero-lead">
+              A quiet, sunlight-filled salon built around healthy hair, tailored shapes that grow
+              out gracefully, and honest one-on-one consultations.
+            </p>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-primary" data-open-booking="">
+                Request an Appointment
+              </button>
+              <a class="btn btn-outline" href="tel:+15125550194">Call the Studio</a>
+            </div>
+            <dl class="hero-meta">
+              <div>
+                <dt class="sr-only">Rating</dt>
+                <dd><strong>4.9 / 5</strong> <span>(Demo 180+ reviews)</span></dd>
+              </div>
+              <div>
+                <dt class="sr-only">Hours</dt>
+                <dd><strong>Tue&ndash;Sat</strong> <span>9:30 AM &ndash; 7 PM</span></dd>
+              </div>
+              <div>
+                <dt class="sr-only">Parking</dt>
+                <dd><strong>Free</strong> <span>Courtyard parking</span></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-media">
+            <figure class="arch-frame">
+              <img
+                src="assets/hero.jpg"
+                alt="Sunlit interior of Marlowe Hair Studio with arched brass mirrors, fluted oak styling stations, and warm ivory plaster walls"
+                width="1200"
+                height="900"
+              />
+            </figure>
+            <p class="hero-caption">Suite B &middot; Natural morning light, private wash lounge.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service Menu Ledger -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-split-head">
+            <div>
+              <p class="eyebrow">Transparent Pricing</p>
+              <h2>Service Menu</h2>
+            </div>
+            <p class="section-note">
+              Every visit includes a full consultation, gentle botanical wash, and effortless
+              blow-dry finish. Final quote confirmed before we begin.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter services by category">
+            <button type="button" role="tab" class="filter-tab active" aria-selected="true" data-filter="all">
+              All Services
+            </button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="cuts">
+              Cuts &amp; Styling
+            </button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="color">
+              Color
+            </button>
+            <button type="button" role="tab" class="filter-tab" aria-selected="false" data-filter="treatments">
+              Treatments
+            </button>
+          </div>
+
+          <ul class="service-ledger" id="service-ledger">
+            <li class="service-row" data-category="cuts">
+              <div class="service-info">
+                <h3>Signature Haircut &amp; Blow-Dry</h3>
+                <p>Precision wet/dry tailoring designed around your natural wave and grow-out.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">60 min</span>
+                <span class="service-price">$85</span>
+                <button type="button" class="link-btn" data-open-booking="Signature Haircut &amp; Blow-Dry">
+                  Request
+                </button>
+              </div>
+            </li>
+
+            <li class="service-row" data-category="cuts">
+              <div class="service-info">
+                <h3>Restyle &amp; Transformation Cut</h3>
+                <p>Extended session for major length changes, bobs, or heavy layering.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">75 min</span>
+                <span class="service-price">$105</span>
+                <button type="button" class="link-btn" data-open-booking="Restyle &amp; Transformation Cut">
+                  Request
+                </button>
+              </div>
+            </li>
+
+            <li class="service-row" data-category="cuts">
+              <div class="service-info">
+                <h3>Bouncy Blowout &amp; Finish</h3>
+                <p>Volume or sleek smooth styling for events, dinners, or effortless weekends.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">45 min</span>
+                <span class="service-price">$60</span>
+                <button type="button" class="link-btn" data-open-booking="Bouncy Blowout &amp; Finish">
+                  Request
+                </button>
+              </div>
+            </li>
+
+            <li class="service-row" data-category="color">
+              <div class="service-info">
+                <h3>Custom Lived-In Balayage</h3>
+                <p>Hand-painted dimensional brightness with gloss toner and bond-building care.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">165 min</span>
+                <span class="service-price">$220</span>
+                <button type="button" class="link-btn" data-open-booking="Custom Lived-In Balayage">
+                  Request
+                </button>
+              </div>
+            </li>
+
+            <li class="service-row" data-category="color">
+              <div class="service-info">
+                <h3>Partial Dimensional Foil</h3>
+                <p>Face-framing ribbons and crown brightness to refresh existing color softly.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">120 min</span>
+                <span class="service-price">$165</span>
+                <button type="button" class="link-btn" data-open-booking="Partial Dimensional Foil">
+                  Request
+                </button>
+              </div>
+            </li>
+
+            <li class="service-row" data-category="color">
+              <div class="service-info">
+                <h3>Single-Process Gloss &amp; Root Melt</h3>
+                <p>Rich, ammonia-free tonal refresh with mirror-like shine and grey blending.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">75 min</span>
+                <span class="service-price">$115</span>
+                <button type="button" class="link-btn" data-open-booking="Single-Process Gloss &amp; Root Melt">
+                  Request
+                </button>
+              </div>
+            </li>
+
+            <li class="service-row" data-category="treatments">
+              <div class="service-info">
+                <h3>Botanical Scalp &amp; Steam Ritual</h3>
+                <p>Warm oil massage, gentle exfoliation, and deep hydration under micro-mist.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">40 min</span>
+                <span class="service-price">$70</span>
+                <button type="button" class="link-btn" data-open-booking="Botanical Scalp &amp; Steam Ritual">
+                  Request
+                </button>
+              </div>
+            </li>
+
+            <li class="service-row" data-category="treatments">
+              <div class="service-info">
+                <h3>Bond Repair Add-On</h3>
+                <p>Strengthens fragile or lightened lengths during any cut or color visit.</p>
+              </div>
+              <div class="service-right">
+                <span class="service-time">20 min</span>
+                <span class="service-price">$40</span>
+                <button type="button" class="link-btn" data-open-booking="Bond Repair Add-On">
+                  Request
+                </button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Editorial Lookbook -->
+      <section class="section lookbook-section" id="lookbook">
+        <div class="container">
+          <div class="section-split-head">
+            <div>
+              <p class="eyebrow">Recent Work</p>
+              <h2>Soft shape. Effortless grow-out.</h2>
+            </div>
+            <p class="section-note">
+              Real daylight photography helps clients picture your studio&rsquo;s style before
+              they ever pick up the phone.
+            </p>
+          </div>
+
+          <div class="lookbook-grid">
+            <figure class="look-item">
+              <div class="look-img-wrap">
+                <img
+                  src="assets/balayage.jpg"
+                  alt="Back view of dimensional honey-caramel wavy balayage hair styled in soft natural light"
+                  loading="lazy"
+                  width="960"
+                  height="1200"
+                />
+              </div>
+              <figcaption>
+                <span class="look-label">01 &middot; Color</span>
+                <h3>Honey-Caramel Lived-In Balayage</h3>
+                <p>Low-maintenance dimension designed to stay seamless for 12&ndash;16 weeks.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="look-item">
+              <div class="look-img-wrap">
+                <img
+                  src="assets/cut.jpg"
+                  alt="Back view of a tailored textured dark-brown bob haircut in warm sunlit studio"
+                  loading="lazy"
+                  width="960"
+                  height="1200"
+                />
+              </div>
+              <figcaption>
+                <span class="look-label">02 &middot; Precision Cut</span>
+                <h3>Tailored Textured Bob</h3>
+                <p>Airy internal layers shaped for quick weekday styling with minimal heat.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Studio Philosophy Band -->
+      <section class="section philosophy-band" id="philosophy">
+        <div class="container philosophy-grid">
+          <div class="philosophy-lead">
+            <p class="eyebrow">Studio Philosophy</p>
+            <h2>&ldquo;Great hair shouldn&rsquo;t need an hour in front of the mirror every morning.&rdquo;</h2>
+            <p>
+              We keep our chair count intentionally small so your appointment never feels rushed,
+              loud, or overbooked.
+            </p>
+          </div>
+
+          <ol class="pillars">
+            <li>
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Consultation first</h3>
+                <p>We map your routine, density, and budget before cutting a single inch.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Low-tox, hair-first formulas</h3>
+                <p>Ammonia-free glosses and gentle bond builders keep shine intact long-term.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>Clear, upfront quotes</h3>
+                <p>No surprise add-on charges at checkout — every treatment is agreed ahead of time.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-split-head">
+            <div>
+              <p class="eyebrow">Client Notes (Sample Demo Copy)</p>
+              <h2>Loved by regulars.</h2>
+            </div>
+          </div>
+          <div class="reviews-grid">
+            <blockquote class="review-item">
+              <p>
+                &ldquo;My balayage still looks blended three months later. The studio feels like
+                taking a breath — calm, sunlit, and never rushed.&rdquo;
+              </p>
+              <footer>&mdash; Hannah R. &middot; Dimensional Color</footer>
+            </blockquote>
+            <blockquote class="review-item">
+              <p>
+                &ldquo;First bob cut where I actually love how it air-dries. Clear pricing upfront
+                and zero pressure to buy extra products.&rdquo;
+              </p>
+              <footer>&mdash; Priya K. &middot; Signature Cut</footer>
+            </blockquote>
+            <blockquote class="review-item">
+              <p>
+                &ldquo;Easy parking, quick text confirmation, and the botanical scalp steam was
+                the best 40 minutes of my week.&rdquo;
+              </p>
+              <footer>&mdash; Claire M. &middot; Scalp Ritual</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit & FAQ -->
+      <section class="section visit-section" id="visit">
+        <div class="container visit-grid">
+          <div class="visit-card">
+            <p class="eyebrow">Visit Us</p>
+            <h2>Plan your appointment</h2>
+            <dl class="visit-details">
+              <div>
+                <dt>Address</dt>
+                <dd>1408 South Congress Ave, Suite&nbsp;B<br />Austin, TX 78704</dd>
+              </div>
+              <div>
+                <dt>Hours</dt>
+                <dd>Tue&ndash;Fri: 9:30 AM &ndash; 7:00 PM<br />Saturday: 9:00 AM &ndash; 5:00 PM<br />Sun&ndash;Mon: Closed</dd>
+              </div>
+              <div>
+                <dt>Direct Contact</dt>
+                <dd>
+                  <a href="tel:+15125550194">(512) 555-0194</a><br />
+                  <a href="mailto:hello@marlowehair.example">hello@marlowehair.example</a>
+                </dd>
+              </div>
+            </dl>
+            <div class="visit-actions">
+              <button type="button" class="btn btn-primary" data-open-booking="">
+                Request Appointment
+              </button>
+              <a class="btn btn-outline" href="sms:+15125550194">Text Studio</a>
+            </div>
+          </div>
+
+          <div class="faq-block">
+            <p class="eyebrow">Good to Know</p>
+            <h2>Common questions</h2>
+
+            <details class="faq-item" open>
+              <summary>Do I need a consultation before booking color?</summary>
+              <p>
+                New balayage or corrective color clients include a 15-minute photo check by text or
+                email so we reserve the right amount of time and give an accurate quote.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>What is your cancellation policy?</summary>
+              <p>
+                Please let us know at least 24 hours ahead if you need to reschedule so we can offer
+                your chair to someone on the waitlist.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Is parking available near the studio?</summary>
+              <p>
+                Yes — complimentary courtyard parking sits directly behind Suite B with easy
+                step-free entrance access.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>How do I confirm my booking?</summary>
+              <p>
+                Tap &ldquo;Request Appointment&rdquo; to prepare a quick email or text with your
+                service and preferred day. The studio replies personally to lock in your slot.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span class="wordmark-main">Marlowe Hair Studio</span>
+          <p class="footer-note">
+            Sample One-Time Handover demo created with Developer Factory.7. Fictional name, phone,
+            email, and reviews shown for layout preview.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#lookbook">Lookbook</a>
+          <a href="#visit">Contact</a>
+          <a href="tel:+15125550194">(512) 555-0194</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky Mobile Conversion Bar -->
+    <div class="mobile-cta-bar" aria-label="Quick contact actions">
+      <a href="tel:+15125550194" class="btn btn-outline">Call</a>
+      <button type="button" class="btn btn-primary" data-open-booking="">
+        Request Booking
+      </button>
+    </div>
+
+    <!-- Accessible Booking Request Modal -->
+    <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+    <div
+      class="booking-modal"
+      id="booking-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">No Online Payment Required</p>
+          <h2 id="modal-title">Request an Appointment</h2>
+        </div>
+        <button type="button" class="icon-close" id="modal-close" aria-label="Close booking dialog">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form id="booking-form" class="modal-form" novalidate>
+        <div class="field">
+          <label for="client-name">Your name</label>
+          <input id="client-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Sarah Jenkins" />
+          <span class="field-error" id="err-name" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="client-phone">Phone or email</label>
+          <input id="client-phone" name="contact" type="text" required placeholder="(512) 555-0123 or you@example.com" />
+          <span class="field-error" id="err-contact" aria-live="polite"></span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="service-select">Service</label>
+            <select id="service-select" name="service">
+              <option value="Signature Haircut &amp; Blow-Dry">Signature Haircut &amp; Blow-Dry ($85)</option>
+              <option value="Restyle &amp; Transformation Cut">Restyle &amp; Transformation Cut ($105)</option>
+              <option value="Bouncy Blowout &amp; Finish">Bouncy Blowout &amp; Finish ($60)</option>
+              <option value="Custom Lived-In Balayage">Custom Lived-In Balayage ($220)</option>
+              <option value="Partial Dimensional Foil">Partial Dimensional Foil ($165)</option>
+              <option value="Single-Process Gloss &amp; Root Melt">Single-Process Gloss &amp; Root Melt ($115)</option>
+              <option value="Botanical Scalp &amp; Steam Ritual">Botanical Scalp &amp; Steam Ritual ($70)</option>
+              <option value="Bond Repair Add-On">Bond Repair Add-On ($40)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="preferred-day">Preferred day</label>
+            <select id="preferred-day" name="day">
+              <option value="Next available weekday">Next available weekday</option>
+              <option value="Tuesday">Tuesday</option>
+              <option value="Wednesday">Wednesday</option>
+              <option value="Thursday">Thursday</option>
+              <option value="Friday">Friday</option>
+              <option value="Saturday morning">Saturday morning</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="client-notes">Notes (optional)</label>
+          <textarea id="client-notes" name="notes" rows="2" placeholder="Current hair length, goals, or preferred time of day"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Prepare Booking Request</button>
+      </form>
+
+      <div id="booking-result" class="booking-result" hidden aria-live="polite">
+        <p class="result-title">Request ready to send</p>
+        <p class="result-text" id="result-summary"></p>
+        <div class="result-actions">
+          <a id="result-mailto" class="btn btn-primary btn-block" href="#">Send via Email</a>
+          <a id="result-sms" class="btn btn-outline btn-block" href="#">Send via Text</a>
+        </div>
+        <button type="button" class="link-btn result-reset" id="result-reset">Edit details</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
